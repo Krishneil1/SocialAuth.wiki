@@ -10,7 +10,7 @@ This Laravel application will let users login using their choice of social netwo
 ```php artisan migrate```
 Lets add the Laravel Socialite
 
-###Require socilite ``composer require laravel/socialite
+### Require socilite ``composer require laravel/socialite
 
 Next add the following in the config app.php in the service providers section.
 ```Laravel\Socialite\SocialiteServiceProvider::class,```
