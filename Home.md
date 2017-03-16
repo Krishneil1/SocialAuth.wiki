@@ -1,6 +1,7 @@
 # Welcome to the SocialAuth wiki!
 This Laravel application will let users login using their choice of social networking sites.
-###Create you laravel/socialite project
+
+### Create you laravel/socialite project
 `composer create-project laravel/laravel SocialAuth 5.4
 `
 ### First add the auth in your new project.
